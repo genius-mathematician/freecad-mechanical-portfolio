@@ -1,0 +1,262 @@
+{
+ "Motor housing": {
+  "color": [
+   0.78,
+   0.8,
+   0.83
+  ],
+  "mat": "Al 6061-T6",
+  "qty": 1,
+  "moving": null
+ },
+ "Rear cover": {
+  "color": [
+   0.35,
+   0.37,
+   0.4
+  ],
+  "mat": "Al 6061-T6, black anodised",
+  "qty": 1,
+  "moving": null
+ },
+ "Encoder PCB (AS5047P-type)": {
+  "color": [
+   0.05,
+   0.35,
+   0.15
+  ],
+  "mat": "FR-4",
+  "qty": 1,
+  "moving": null
+ },
+ "Encoder magnet D6x2.5": {
+  "color": [
+   0.7,
+   0.1,
+   0.1
+  ],
+  "mat": "NdFeB, diametric",
+  "qty": 1,
+  "moving": "rot"
+ },
+ "Stator 85 x 52.5 x 16 (24 slot)": {
+  "color": [
+   0.3,
+   0.32,
+   0.35
+  ],
+  "mat": "M19 laminations",
+  "qty": 1,
+  "moving": null
+ },
+ "Windings (simplified)": {
+  "color": [
+   0.8,
+   0.45,
+   0.2
+  ],
+  "mat": "Copper",
+  "qty": 1,
+  "moving": null
+ },
+ "Rotor back iron + hub": {
+  "color": [
+   0.4,
+   0.42,
+   0.45
+  ],
+  "mat": "1018 steel",
+  "qty": 1,
+  "moving": "rot"
+ },
+ "Rotor magnets (28 poles)": {
+  "color": [
+   0.25,
+   0.25,
+   0.3
+  ],
+  "mat": "NdFeB N42SH",
+  "qty": 1,
+  "moving": "rot"
+ },
+ "Eccentric input shaft": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "42CrMo4, cams ground",
+  "qty": 1,
+  "moving": "rot"
+ },
+ "61802 rear (15x24x5)": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "bearing",
+  "qty": 1,
+  "moving": null
+ },
+ "61802 front (15x24x5)": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "bearing",
+  "qty": 1,
+  "moving": "out"
+ },
+ "61805 cam bearing": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "bearing",
+  "qty": 2,
+  "moving": "cam"
+ },
+ "Crossed roller bearing outer ring (60x90x13)": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "bearing",
+  "qty": 1,
+  "moving": null
+ },
+ "Crossed roller bearing inner ring": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "bearing",
+  "qty": 1,
+  "moving": "out"
+ },
+ "Reducer housing / pin ring": {
+  "color": [
+   0.78,
+   0.8,
+   0.83
+  ],
+  "mat": "Al 7075-T6 (hard-anodised grooves) or 42CrMo4",
+  "qty": 1,
+  "moving": null
+ },
+ "Pin retaining spacer ring": {
+  "color": [
+   0.35,
+   0.37,
+   0.4
+  ],
+  "mat": "Al 7075-T6",
+  "qty": 1,
+  "moving": null
+ },
+ "Ring pins D6 x 16 (16 off)": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "52100 dowel, h5",
+  "qty": 1,
+  "moving": null
+ },
+ "Front cover ring": {
+  "color": [
+   0.35,
+   0.37,
+   0.4
+  ],
+  "mat": "Al 6061-T6, black anodised",
+  "qty": 1,
+  "moving": null
+ },
+ "Cycloid disc A": {
+  "color": [
+   0.45,
+   0.5,
+   0.58
+  ],
+  "mat": "20CrMnTi carburised, profile ground",
+  "qty": 1,
+  "moving": "discA"
+ },
+ "Cycloid disc B": {
+  "color": [
+   0.45,
+   0.5,
+   0.58
+  ],
+  "mat": "20CrMnTi carburised, profile ground",
+  "qty": 1,
+  "moving": "discB"
+ },
+ "Output pin carrier": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "42CrMo4, QT",
+  "qty": 1,
+  "moving": "out"
+ },
+ "Output pins D6 x 30 (6 off)": {
+  "color": [
+   0.62,
+   0.64,
+   0.67
+  ],
+  "mat": "52100 dowel, m6 press fit in carrier, close slide fit in flange",
+  "qty": 1,
+  "moving": "out"
+ },
+ "Output flange": {
+  "color": [
+   0.78,
+   0.8,
+   0.83
+  ],
+  "mat": "Al 7075-T6",
+  "qty": 1,
+  "moving": "out"
+ },
+ "M3x45 SHCS, ISO 4762 (8 off)": {
+  "color": [
+   0.18,
+   0.19,
+   0.21
+  ],
+  "mat": "12.9 steel",
+  "qty": 1,
+  "moving": null
+ },
+ "M3x12 countersunk, ISO 10642 (6 off)": {
+  "color": [
+   0.18,
+   0.19,
+   0.21
+  ],
+  "mat": "10.9 steel",
+  "qty": 1,
+  "moving": "out"
+ },
+ "M2.5x6 countersunk (4 off)": {
+  "color": [
+   0.18,
+   0.19,
+   0.21
+  ],
+  "mat": "steel",
+  "qty": 1,
+  "moving": null
+ }
+}
